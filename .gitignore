@@ -142,3 +142,21 @@ logs/
 *.dll
 output/
 temp/
+
+# Advanced features specific
+loader*.py
+loader*.exe
+*_merger.py
+*_bloated.py
+*_autorun.zip
+encryption_key_*.txt
+*.pfx
+*.cer
+
+# Network spreading artifacts
+infected_hosts.txt
+credentials.txt
+
+# Test files
+test_installation.py
+test_advanced.py
